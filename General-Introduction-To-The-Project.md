@@ -105,6 +105,7 @@ status (ACTIVE/PASSIVE)
 hasBrandId / hasCategoryId şu an root.get("brand").get("id") yapıyor. Bu bazı durumlarda implicit join yaratır; istersen açık join ile yazılabilir ama bu hali de çoğu projede kabul edilir.
 
 **Specification**
+
 ProductSpecifications returns a Specification<Product> for each filter.
 If a filter parameter is null, it returns null → Spring Data JPA treats this as “do not apply this filter.”
 Applied filters:
